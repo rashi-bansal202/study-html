@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Grid</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        .container {
+            width: 720px;
+            height: 430px;
+            border: 5px solid black;
+
+            display: grid;
+            grid-template-columns: 20% 60% 20%;
+            grid-template-rows: 32% 34% 34%;
+        }
+
+        .left {
+            grid-column: 1;
+            grid-row: 1 / 4;
+            border-right: 5px solid black;
+        }
+
+        .top {
+            grid-column: 2;
+            grid-row: 1;
+            border-right: 5px solid black;
+            border-bottom: 5px solid black;
+        }
+
+        .middle {
+            grid-column: 2;
+            grid-row: 2;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            border-right: 5px solid black;
+            border-bottom: 5px solid black;
+        }
+
+        .middle-left {
+            border-right: 5px solid black;
+        }
+
+        .bottom {
+            grid-column: 2;
+            grid-row: 3;
+            border-right: 5px solid black;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="left"></div>
+
+        <div class="top"></div>
+
+        <div class="middle">
+            <div class="middle-left"></div>
+            <div class="middle-right"></div>
+        </div>
+
+        <div class="bottom"></div>
+
+    </div>
+
+</body>
+</html>

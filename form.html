@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+        }
+
+        .main {
+            width: 85%;
+            min-height: 650px;
+            margin: 30px auto;
+            background: linear-gradient(120deg, #24539b, #16a6c9);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .login-box {
+            width: 520px;
+            background: #fffef0;
+            padding: 45px 60px;
+            border-radius: 12px;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 30px;
+            font-weight: normal;
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            font-size: 15px;
+            margin: 20px 0 10px;
+            color: #444;
+        }
+
+        input[type="email"],
+        input[type="password"],
+        input[type="text"] {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-bottom: 1px solid #ccc;
+            background: transparent;
+            outline: none;
+            font-size: 15px;
+        }
+
+        .show {
+            margin: 25px 0;
+            font-size: 14px;
+            color: #555;
+        }
+
+        .show input {
+            margin-right: 5px;
+        }
+        
+        button {
+            width: 100%;
+            padding: 18px;
+            background: #168fc5;
+            color: white;
+            border: none;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #126fa0;
+        }
+
+        
+
+        a {
+            color: #168fc5;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .main {
+                width: 95%;
+                min-height: 600px;
+            }
+
+            
+    </style>
+</head>
+
+<body>
+
+    <main class="main">
+
+        <section class="login-box">
+
+            <h1>Login</h1>
+
+            <form onsubmit="event.preventDefault(); alert('Login demo submitted!');">
+
+                <label>Email:</label>
+                <input type="email" placeholder="Enter email" required>
+
+                <label>Password:</label>
+                <input type="password" id="password"
+                       placeholder="Enter password" required>
+
+                <div class="show">
+                    <input type="checkbox" onclick="showPassword()">
+                    Show Password
+                </div>
+
+                <button type="submit">SIGN IN</button>
+
+            </form>
+
+    </main>
+
+ 
+</body>
+</html>
+

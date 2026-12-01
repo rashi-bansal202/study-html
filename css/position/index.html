@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>positioning</title>
+</head>
+<style>
+    /* #container{
+           background-color: red;
+           height: 200px;
+           width: 200px;     
+    } */
+    .box{
+        width: 100px;
+        height: 100px;
+        background-color: red;
+        margin: 20px;
+    }
+    #box1{
+        background-color: blue;
+        position: relative;
+        right: 10px;
+        bottom: 20px;
+    }
+    #box2{
+        position: absolute;
+        top: 20px;
+        right: 10px;
+        background-color: yellow;
+    }
+    #box3{
+        position: fixed;
+        top: 0;
+        left: 50px;
+        background-color: blueviolet;
+        z-index: 1;
+    }
+    #box4{
+        position: sticky;
+        top: 5px;
+    }
+</style>
+<body>
+    <div id="container">
+        <div class="box" id="box1"></div>
+        <div class="box" id="box2"></div>
+        <div class="box"id="box3" ></div>
+        <div class="box"id="box4" ></div>   
+
+       
+
+
+    </div>
+</body>
+</html>
